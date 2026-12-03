@@ -12,6 +12,6 @@ You can also embed plots, for example:
 
 ```{r pressure, echo=FALSE}
 plot(iris$Sepal.Length, iris$Sepal.Width)
+plot(iris$Petal.Length, iris$Petal.Width)
 ```
 
-Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot.
