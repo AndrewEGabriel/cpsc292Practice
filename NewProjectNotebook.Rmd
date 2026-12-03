@@ -1,0 +1,15 @@
+---
+title: "NewProjectNotebook"
+author: "Andrew Gabriel"
+date: "2026-12-03"
+output: html_document
+---
+
+# Practice Notebook
+
+This is my practice notebook
+
+```{r}
+plot(mtcars$mpg, mtcars$wt)
+```
+
