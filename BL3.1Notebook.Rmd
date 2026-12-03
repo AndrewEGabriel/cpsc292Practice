@@ -21,7 +21,7 @@ usethis::create_github_token()
 
 Click "generate token" and WRITE IT DOWN!!!!
 
-REDACTED
+YOUR_TOKEN_HERE
 
 Save the PAT in RStudio: 
 
